@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T05:24:28Z",
+  "updatedAt": "2026-12-18T12:46:55Z",
   "connectors": {
     "nepalImpact": {
       "enabled": true,
-      "recordsFetched": 51,
-      "recordsImported": 38,
+      "recordsFetched": 52,
+      "recordsImported": 39,
       "endpoint": "https://nepalimpact.org/api/v1/opportunities"
     },
     "psc": {
