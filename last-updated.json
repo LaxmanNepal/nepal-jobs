@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:07:54Z",
-  "activeJobs": 35,
+  "updatedAt": "2026-12-23T06:01:08Z",
+  "activeJobs": 30,
   "expiredRemoved": 0,
   "automation": "GitHub Actions",
   "refreshInterval": "Every 6 hours"
